@@ -7,7 +7,7 @@ const api = axios.create({
   },
 });
 
-// ⬇️ INI YANG KAMU BELUM PUNYA
+
 api.interceptors.request.use((config) => {
   if (typeof window !== "undefined") {
     const token = localStorage.getItem("token");
